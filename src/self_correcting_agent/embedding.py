@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Embeddings with an offline fallback.
 
 The production setup used a local sentence-embedding model (MiniLM, 384 dims).

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Append-only lesson ledger.
 
 A lesson is one user correction turned into a rule:

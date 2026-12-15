@@ -133,4 +133,15 @@ tests/            pytest，离线
 - [docs/lessons.md](docs/lessons.md)：踩过的坑与诚实的限制
 - [DECISIONS.md](DECISIONS.md)：收录与排除的决定
 
-License: MIT
+## 许可证 / License
+
+本项目以 [MIT 许可证](LICENSE) 发布，Copyright (c) 2026 DropNowOfficial。
+软件按「原样」（as is）提供，不附带任何形式的担保，详见 LICENSE。
+*Provided "as is", without warranty of any kind, as stated in the MIT License.*
+
+可选依赖及模型的许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)（模型权重不随仓库分发）。
+
+- [CONTRIBUTING.md](CONTRIBUTING.md)：如何参与贡献
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)：行为准则
+- [SECURITY.md](SECURITY.md)：安全问题请私下报告
+- [CHANGELOG.md](CHANGELOG.md)：变更记录

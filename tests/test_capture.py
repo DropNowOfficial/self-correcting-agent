@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 from datetime import datetime
 
 from self_correcting_agent.capture import Capture, looks_like_complaint

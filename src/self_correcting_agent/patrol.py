@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Patrol: a periodic, independent scan of what the agent actually sent.
 
 The gate stops known mistakes before sending. The patrol assumes the gate may

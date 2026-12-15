@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Memory retrieval scoring.
 
     score = 0.45 * relevance + 0.30 * recency + 0.25 * importance

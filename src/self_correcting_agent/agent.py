@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """A neutral demo agent wiring the pieces into one turn.
 
     prepare token -> brief (memories + live lessons) -> draft -> gate -> (retry) -> send

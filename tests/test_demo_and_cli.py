@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 import json
 import runpy
 from datetime import datetime, timedelta

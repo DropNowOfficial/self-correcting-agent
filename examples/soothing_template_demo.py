@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """End-to-end demo with a fake model. No network, no downloads.
 
 Story: the agent opens replies with a generic comfort template. The user says

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Regression cases: a rule is only real if a bad draft can still fail it.
 
 Every live lesson with `bad_examples` compiles to a must-block case; every

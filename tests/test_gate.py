@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 from datetime import datetime
 
 from self_correcting_agent.gate import PreSendGate, Violation

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """One-shot turn tokens: one prepared turn may produce at most one sent reply.
 
 This is the mechanism behind "duplicate pushes never happen twice":

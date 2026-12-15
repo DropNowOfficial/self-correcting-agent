@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """External review: package the system for another model, merge proposals back safely.
 
 Principle: the reviewing model returns PROPOSALS (files + rationale). Nothing it

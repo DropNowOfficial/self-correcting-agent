@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Pre-send gate: block drafts that violate live rules.
 
 Detection layers per lesson (all optional, any hit blocks):

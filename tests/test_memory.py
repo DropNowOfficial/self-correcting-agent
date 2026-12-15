@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 from datetime import datetime, timedelta
 
 from self_correcting_agent.embedding import HashingEmbedder, cosine, dice

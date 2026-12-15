@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Tiny CLI: `sca --dir .sca <command>`
 
   add --wrong ... --right ... [--pattern RE ...] [--activate]

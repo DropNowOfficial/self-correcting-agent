@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """self_correcting_agent: turn user corrections into rules that keep working.
 
 Core pieces

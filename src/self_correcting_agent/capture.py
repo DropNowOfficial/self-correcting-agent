@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Correction capture: complaint -> existing lesson, or a new draft.
 
 Paths that feed the ledger (all of them go through `Capture` or the same `Ledger.add`):
